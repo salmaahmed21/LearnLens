@@ -1,0 +1,23 @@
+/* LearnLens Design A: dialogs and links added from the Figma prototype */
+.llov{position:fixed;inset:0;z-index:60;background:rgba(17,28,36,.42);display:flex;align-items:center;justify-content:center}
+.llov[hidden]{display:none}
+.llbox{width:540px;max-width:calc(100vw - 40px);background:#fff;border-radius:16px;padding:26px 28px;box-shadow:0 18px 50px rgba(15,30,40,.22)}
+.llbox h3{font-size:20px;font-weight:700;letter-spacing:-.2px;margin-bottom:10px}
+.llbox p{font-size:13.5px;margin-top:8px}
+.llbox ol{margin:6px 0 0 20px;font-size:14px;line-height:1.75}
+.llbox .hw{font-family:'Segoe Print','Comic Sans MS',cursive;font-size:17px;color:#2B3A55;margin-top:10px;background:#FBF8EF;border:1px solid #E9E2CC;border-radius:8px;padding:14px 16px}
+.llbox .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.llbox button.btn{cursor:pointer;font-family:inherit}
+.nl{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:10px;background:#F4FAF8;margin-top:8px}
+.nl .ndot{width:8px;height:8px;border-radius:50%;background:#1E5E57;margin-left:auto;flex:none}
+a.foot{color:#5B6675;border-radius:8px}
+a.foot:hover{background:#F2F6F7;color:#14504A}
+a.foot.on{background:#E6F1EF;color:#14504A;font-weight:600}
+.edit{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#14504A;text-transform:none;letter-spacing:0;cursor:pointer}
+.edit:hover{text-decoration:underline}
+.ta .edit{float:right;margin-left:10px}
+a.inp{color:inherit;cursor:pointer}
+a.inp:hover{border-color:#9CC4BD}
+a.opt{cursor:pointer}
+a.opt:hover{border-color:#9CC4BD}
+.gatemsg{display:none!important}
